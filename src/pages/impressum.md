@@ -20,7 +20,7 @@ title: Impressum
 
 **Technischer Betrieb**
 <div class="contact">
-    <p>Tobias Holke</p>
+    <p>Tobias Linnemann-Holke</p>
     <p>Fachhochschule Südwestfalen<br>
       Fachbereich Informatik und Naturwissenschaften
     </p>
