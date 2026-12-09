@@ -15,7 +15,7 @@
     "@astrojs/ts-plugin": "^1.11.0",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
-    "preact": "^11.2.0",
+    "preact": "^11.3.0",
     "sass": "^1.108.2",
     "tailwindcss": "^4.3.5"
   }
